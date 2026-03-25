@@ -1,0 +1,24 @@
+{
+  "_comment": "Key changes vs standalone package.json required for goat-sdk/goat monorepo context",
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run --passWithNoTests"
+  },
+  "dependencies": {
+    "zod": "catalog:",
+    "@goat-sdk/core": "workspace:*",
+    "@goat-sdk/wallet-solana": "workspace:*",
+    "@solana/web3.js": "catalog:"
+  },
+  "peerDependencies": {
+    "@goat-sdk/core": "workspace:*"
+  },
+  "homepage": "https://ohmygoat.dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/goat-sdk/goat.git"
+  },
+  "bugs": {
+    "url": "https://github.com/goat-sdk/goat/issues"
+  }
+}

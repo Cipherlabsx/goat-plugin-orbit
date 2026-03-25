@@ -1,0 +1,68 @@
+{
+  "name": "goat-plugin-orbit",
+  "version": "0.1.0",
+  "description": "GOAT SDK plugin for Orbit Finance DLMM — swap, liquidity, and price tools for any AI agent",
+  "license": "MIT",
+  "author": "Orbit Finance / CipherLabs",
+  "homepage": "https://cipherlabsx.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Cipherlabsx/goat-plugin-orbit.git"
+  },
+  "keywords": [
+    "goat",
+    "goat-sdk",
+    "solana",
+    "dlmm",
+    "orbit",
+    "defi",
+    "ai-agent",
+    "vercel-ai",
+    "langchain",
+    "eliza"
+  ],
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts --clean",
+    "dev": "tsup src/index.ts --format esm,cjs --dts --watch",
+    "lint": "tsc --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "zod": "^3.22.0"
+  },
+  "peerDependencies": {
+    "@goat-sdk/core": ">=0.4.0",
+    "@goat-sdk/wallet-solana": ">=0.2.0",
+    "@solana/web3.js": ">=1.90.0",
+    "orbit-dlmm": ">=0.1.0"
+  },
+  "peerDependenciesMeta": {
+    "orbit-dlmm": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@goat-sdk/core": "^0.4.0",
+    "@goat-sdk/wallet-solana": "^0.2.0",
+    "@solana/web3.js": "^1.98.0",
+    "orbit-dlmm": "^0.1.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.5.0"
+  }
+}
